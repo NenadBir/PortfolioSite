@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/styles/style.css" />
+    <link rel="stylesheet" href="assets/styles/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <title>Portfolio</title>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container">
+          <a class="navbar-brand logo" href="#"> Portfolio </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navMenu"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="#about"> About </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#education"> Education </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#projects"> Projects </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#skills"> Skills </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#contact"> Contact </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-6 hero-text">
+            <h4>Hello, I'm</h4>
+
+            <h1>Nenad Birovljevic</h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+              I create modern, responsive and user-friendly web applications
+              with attention to detail and clean code.
+            </p>
+
+            <a href="#projects" class="btn hero-btn"> View my work </a>
+          </div>
+
+          <div class="col-lg-6 text-center">
+            <img
+              src="assets/images/hero-img.png"
+              alt="Profile image"
+              class="hero-image img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section-padding">
+      <div class="about-wrapper">
+        <div class="about-text">
+          <h2>About Me</h2>
+
+          <p>
+            I am a passionate Frontend Developer focused on building modern,
+            responsive and user-friendly web applications. I enjoy turning
+            complex problems into simple, clean and intuitive designs.
+          </p>
+
+          <p>
+            My goal is to continuously improve my skills and create impactful
+            digital experiences.
+          </p>
+
+          <a href="#contact" class="btn about-btn">Contact Me</a>
+        </div>
+
+        <div class="about-image">
+          <img src="assets/images/author-img.png" alt="About image" />
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="education section-padding">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-grid">
+          <div class="edu-card">
+            <h3>High School</h3>
+            <p>Technical School - Information Technology Technician</p>
+            <span>2021 - 2025</span>
+          </div>
+
+          <div class="edu-card">
+            <h3>College</h3>
+            <p>ICT College - Internet Technologies (Web Programming)</p>
+            <span>2025 - Present</span>
+          </div>
+
+          <div class="edu-card">
+            <h3>Course</h3>
+            <p>
+              Completed online courses focused on modern web development,
+              responsive design and frontend technologies.
+            </p>
+            <span>Online Learning / Udemy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <div class="card project-card">
+            <img
+              src="assets/images/crypto-project.png"
+              class="card-img-top"
+              alt="Project 1"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Crypto Hopper</h5>
+
+              <p class="card-text">
+                Modern crypto trading platform concept focused on high
+                customization and user control, aiming to simplify automated
+                trading and make advanced strategies more accessible through a
+                clean and intuitive interface.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+
+          <div class="card project-card">
+            <img
+              src="assets/images/ai-bot-project.png"
+              class="card-img-top"
+              alt="Project 2"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Optimal AI</h5>
+
+              <p class="card-text">
+                AI-powered development assistant concept that helps generate
+                production-ready code with an emphasis on safety, reliability,
+                and reducing the risk of errors in deployment workflows.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+
+          <div class="card project-card">
+            <img
+              src="assets/images/doppler-project.png"
+              class="card-img-top"
+              alt="Project 3"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Doppler</h5>
+
+              <p class="card-text">
+                Developer-focused tool concept for secure secrets management,
+                integrated with CI/CD pipelines to streamline workflow
+                automation while maintaining strong security standards across
+                projects.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+
+          <div class="card project-card">
+            <img
+              src="assets/images/emma-project.png"
+              class="card-img-top"
+              alt="Project 1"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Emma</h5>
+
+              <p class="card-text">
+                Fintech application concept focused on personal finance
+                management, helping users improve credit health, track spending
+                habits, and build better financial discipline through an
+                all-in-one experience.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+
+          <div class="card project-card">
+            <img
+              src="assets/images/tax-project.png"
+              class="card-img-top"
+              alt="Project 2"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Lemon squeezy</h5>
+
+              <p class="card-text">
+                Digital commerce platform concept that simplifies selling
+                digital products, subscriptions, and software licenses, with a
+                focus on speed, security, and a smooth checkout experience.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+
+          <div class="card project-card">
+            <img
+              src="assets/images/music-project.png"
+              class="card-img-top"
+              alt="Project 3"
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Brain FM</h5>
+
+              <p class="card-text">
+                Productivity-focused audio platform concept designed to enhance
+                concentration and performance through adaptive sound experiences
+                tailored to different tasks and mental states.
+              </p>
+
+              <a href="#" class="btn project-btn">View Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section-padding">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <img src="assets/images/html-5.png" alt="HTML" />
+            <h3>HTML</h3>
+            <p>Semantic structure and accessibility</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 95%"></div>
+            </div>
+
+            <span class="skill-percent">95%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/css-3.png" alt="CSS" />
+            <h3>CSS</h3>
+            <p>Responsive design and animations</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 90%"></div>
+            </div>
+
+            <span class="skill-percent">90%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/js.png" alt="JavaScript" />
+            <h3>JavaScript</h3>
+            <p>DOM manipulation and modern ES6+</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 80%"></div>
+            </div>
+
+            <span class="skill-percent">80%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/typescript.png" alt="TypeScript" />
+            <h3>TypeScript</h3>
+            <p>Strong typing and scalable applications</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 75%"></div>
+            </div>
+
+            <span class="skill-percent">75%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/angular.png" alt="Angular" />
+            <h3>Angular</h3>
+            <p>SPA development and reusable components</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 75%"></div>
+            </div>
+
+            <span class="skill-percent">75%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/nodejs.png" alt="NodeJS" />
+            <h3>NodeJS</h3>
+            <p>Backend APIs and server-side development</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 70%"></div>
+            </div>
+
+            <span class="skill-percent">70%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/vuejs.png" alt="VueJS" />
+            <h3>VueJS</h3>
+            <p>Reactive interfaces and component-based UI</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 70%"></div>
+            </div>
+
+            <span class="skill-percent">70%</span>
+          </div>
+
+          <div class="skill-card">
+            <img src="assets/images/bootstrap.png" alt="Bootstrap" />
+            <h3>Bootstrap</h3>
+            <p>Fast and responsive UI development</p>
+
+            <div class="skill-progress">
+              <div class="skill-fill" style="width: 90%"></div>
+            </div>
+
+            <span class="skill-percent">90%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="row justify-content-center align-items-stretch contact-box">
+          <div class="col-lg-5 col-md-6 mb-4 mb-lg-0">
+            <div class="contact-info h-100">
+              <h3>Open for collaborations</h3>
+
+              <p>
+                If you have a project idea, internship or freelance opportunity
+                , feel free to contact me through the form.
+              </p>
+
+              <ul>
+                <li>&#9679; Frontend development</li>
+                <li>&#9679; Freelance work</li>
+                <li>&#9679; Internship opportunities</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6">
+            <form class="contact-form h-100">
+              <div class="mb-3">
+                <input
+                  type="text"
+                  class="form-control contact-input"
+                  placeholder="Full Name"
+                />
+              </div>
+
+              <div class="mb-3">
+                <input
+                  type="email"
+                  class="form-control contact-input"
+                  placeholder="Email"
+                />
+              </div>
+
+              <div class="mb-3">
+                <textarea
+                  class="form-control contact-input"
+                  rows="5"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn contact-btn w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-text">
+            <h4>Nenad Birovljevic</h4>
+            <p>Frontend Developer from Serbia</p>
+          </div>
+        </div>
+
+        <div class="footer-center">
+          <a
+            href="assets/documents/portfolio_ocenjivanje_nenad_birovljevic.docx"
+            class="footer-link"
+          >
+            PDF FILE
+          </a>
+        </div>
+
+        <div class="footer-right">
+          <a href="https://www.github.com/" target="_blank" class="social-icon">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            class="social-icon"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            class="social-icon"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="https://www.gmail.com/" target="_blank" class="social-icon"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
